@@ -12302,7 +12302,6 @@
 103.79.201.*
 103.79.202.*
 103.79.203.*
-103.79.228.*
 103.79.229.*
 103.81.4.*
 103.81.5.*
@@ -13365,6 +13364,8 @@
 103.220.153.*
 103.220.154.*
 103.220.155.*
+103.220.156.*
+103.220.157.*
 103.220.160.*
 103.220.161.*
 103.220.162.*
@@ -17053,6 +17054,7 @@
 112.65.*.*
 112.66.*.*
 112.67.*.*
+112.73.118.*
 112.74.*.*
 112.80.*.*
 112.81.*.*
@@ -39236,6 +39238,7 @@
 203.107.62.*
 203.107.63.*
 203.107.70.*
+203.107.71.*
 203.107.72.*
 203.107.73.*
 203.107.74.*
@@ -55780,7 +55783,12 @@ Invalid CIDR: 240a:a00e::/48 (Expected 4 octets in '240a:a00e::')
 Invalid CIDR: 240a:a00e:100::/40 (Expected 4 octets in '240a:a00e:100::')
 Invalid CIDR: 240a:a00f::/32 (Expected 4 octets in '240a:a00f::')
 Invalid CIDR: 240a:a010::/28 (Expected 4 octets in '240a:a010::')
-Invalid CIDR: 240a:a020::/29 (Expected 4 octets in '240a:a020::')
+Invalid CIDR: 240a:a020::/30 (Expected 4 octets in '240a:a020::')
+Invalid CIDR: 240a:a024::/31 (Expected 4 octets in '240a:a024::')
+Invalid CIDR: 240a:a026::/32 (Expected 4 octets in '240a:a026::')
+Invalid CIDR: 240a:a027:1::/48 (Expected 4 octets in '240a:a027:1::')
+Invalid CIDR: 240a:a027:2::/47 (Expected 4 octets in '240a:a027:2::')
+Invalid CIDR: 240a:a027:190::/48 (Expected 4 octets in '240a:a027:190::')
 Invalid CIDR: 240a:a031::/32 (Expected 4 octets in '240a:a031::')
 Invalid CIDR: 240a:a032::/31 (Expected 4 octets in '240a:a032::')
 Invalid CIDR: 240a:a034::/30 (Expected 4 octets in '240a:a034::')
